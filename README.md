@@ -2,7 +2,7 @@
 
 DSH SIM 把对话中明确指出的返工问题整理成案例，在同一组案例上比较原策略和候选策略。通过复核的策略可以用于同一工作区的后续会话。桌面伙伴汐汐会在补查线索、回放、采用或保留策略，以及一轮对话完成时，用动作、字幕和可选语音提醒你。
 
-![汐汐拿起放大镜补查线索，随后演示本轮完成动作](https://raw.githubusercontent.com/yhfgyyf/dsh-sim/v0.9.3/docs/xixi.gif)
+<img src="https://raw.githubusercontent.com/yhfgyyf/dsh-sim/v0.9.3/docs/xixi.gif" alt="汐汐拿起放大镜补查线索，随后演示本轮完成动作" width="240">
 
 *画面取自插件 0.9.3 自带的 3D 模型和播放器，依次展示「补查线索」和「本轮完成」。*
 
