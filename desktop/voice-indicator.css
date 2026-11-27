@@ -1,0 +1,23 @@
+#recording[data-speaking="true"], .sc-recording[data-speaking="true"] {
+  width: 23px;
+  height: 17px;
+  border-radius: 9px;
+  background: #147769;
+  box-shadow: 0 0 0 1px #18584e;
+}
+#recording[data-speaking="true"]::after, .sc-recording[data-speaking="true"]::after {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  background: linear-gradient(white, white) left center / 3px 55%,
+    linear-gradient(white, white) center / 3px 100%,
+    linear-gradient(white, white) right center / 3px 70%;
+  background-repeat: no-repeat;
+  animation: xixi-speech-bars 360ms ease-in-out infinite alternate;
+}
+@keyframes xixi-speech-bars {
+  to { background-size: 3px 95%, 3px 55%, 3px 90%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #recording[data-speaking="true"]::after, .sc-recording[data-speaking="true"]::after { animation: none; }
+}

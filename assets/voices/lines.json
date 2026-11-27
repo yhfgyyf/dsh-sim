@@ -1,0 +1,5 @@
+{
+  "bubble": {"name":"元气泡泡","investigate":"发现线索啦，我再查查！","replay":"两个办法，比一比！","adopted":"新办法通过啦！","retained":"记好啦，我们用原来的办法！","completed":"这一轮完成啦，看看吧！"},
+  "cotton": {"name":"轻柔棉糖","investigate":"我看到线索了，一起看看吧。","replay":"我来轻轻地比一比。","adopted":"嗯，新办法通过啦。","retained":"这次呀，还是用原来的办法。","completed":"这一轮好啦，来看看吧。"},
+  "bell": {"name":"俏皮铃音","investigate":"咦？有条线索，去瞧瞧！","replay":"来啦，两个办法比个赛！","adopted":"好耶！新办法胜出啦！","retained":"收到，老办法继续上场！","completed":"叮咚！这一轮收工啦！"}
+}

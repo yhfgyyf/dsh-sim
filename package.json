@@ -1,0 +1,49 @@
+{
+  "name": "dsh-sim",
+  "version": "0.9.3",
+  "description": "DSH 会话策略优化、案例回放与鲸鱼娘语音伙伴",
+  "type": "module",
+  "main": "./index.js",
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "README.zh-CN.md",
+    "client.js",
+    "docs/鲸鱼娘提醒设计.md",
+    "assets/model/xixi.glb",
+    "assets/model/NOTICE.md",
+    "desktop"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build:client": "node scripts/build-client.mjs"
+  },
+  "engines": {
+    "node": "^22.16.0 || >=24.0.0"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  }
+}
